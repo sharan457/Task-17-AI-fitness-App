@@ -1,0 +1,59 @@
+
+1. *How do I know which challenge variant is right for me?*
+Sometimes, a challenge has variants - home, gym, beginner, intermediate, advanced, and all sorts of other combinations. How can you know which one is best for you?
+‘Beginner’ plans are for those new to the gym. If you’ve never trained before, or you have but are not confident with training, then select a beginner plan. They’re perfect to get you up and running and consistent with training without stretching you too far. Ideally for those with <6 months experience at the gym. Alternatively, you are an intermediate lifter but are coming back to training after a long time.
+‘Intermediate’ plans are for those who are comfortable at the gym, who want to push themselves a bit more. You have over 6 months experience and don’t feel like the gym is a ‘daunting’ place anymore. You want to push yourself past a basic level. Alternatively, you are an advanced lifter but are coming back after a long break.
+‘Advanced’ plans are for those who are very comfortable at the gym, have been pushing themselves for a while, have their schedule dialled in and want to take things to the next level. If you’re an intermediate lifter and would like to challenge yourself and see if you’ve got what it takes to get to the next level, this is also for you! But remember, always push yourself safely and don’t overtrain.
+
+2. *I’m not here for a challenge - how do I know which plan is for me?*
+If you’re here for a challenge, but you’re not sure which one - first, identify yourself as a beginner, intermediate or advanced lifter, and then pick a the challenge that suits your equipment set (home or gym). This will help narrow down the attributes you’re looking for. If you still have multiple plans to pick from, make sure you pick a plan with as many workouts per week as you are willing to consistently commit to.
+If you’re a beginner / uncomfortable at the gym, start out with a home plan over anything else - the main thing is making sure there are no barriers to you getting in your workouts each week!
+
+3. *How do I sign up for a challenge?*If you’re here to take part in a live (or soon to be live) challenge, go to the Explore page, and you should see the challenge available to enter in the ‘new releases’ section, at the top of the page.
+If the challenge is not live yet but soon to be, you will see a countdown - this means it’s not live yet, but you can still secure your spot and be notified when it does go live! Simply tap on the plan > “secure your spot” on the plan information page. You will then see a countdown on your calendar screen letting you know when the plan will go live.
+If the plan is already live, you should see a red “LIVE” label on the plan artwork. Tap on it > “schedule this plan” and you will be taken on the flow to schedule the plan into your calendar based on your schedule preferences.
+
+4. *How do I select a plan?*
+You can go to the Explore page, tap on a workout plan and then go through the flow to confirm it. If it is a plan that has not yet released (and has a countdown), you can ‘secure your spot’ and you will be notified when the plan goes live. If it’s a plan that is live, or has been live in the past, then you can go ahead and schedule it into your calendar.
+When you schedule a plan into your calendar, if you have an existing plan, then it will be cleared. You can only schedule one plan at a time. Once you have scheduled in a plan, you can find details about the plan in the Workout Plan Panel at the top of your dashboard.
+
+5. *How do I change or set my rest days?*<TBC - changing this flow>
+
+6. *How do I change or set my workout days?*<TBC - changing this flow>
+
+7. *How do I move workouts around in this week?*
+Go to the ‘Today’ tab (with your calendar), and tap on the calendar icon in the top right hand corner. From here, you can modify your workout schedule by dragging and dropping individual workouts across days and updating your schedule for each week. You can also preview future weeks to modify individual workout dates for next week, or the week after, and so on. You can view your past weeks, but you will not be able to modify the days you completed workouts.
+
+8. *How do I shift my whole plan back or forward?*
+If you’re going on vacation, for instance, and you want to take a 10 day break from workouts - you may want to shift your whole program back by 10 days. To do this,
+- Go to Dashboard > Workout Plan Panel > Modify Schedule
+- Select ‘Shift Schedule’
+Now you should be able to move your entire schedule back and forth by a number of days to best suit your needs.
+
+9. *I’m on a gym plan, but I want to switch to a home workout just for today. How can I do it?*
+Unfortunately, it’s not possible to switch out a gym workout for a home one just yet - but we’re working on it! In the meantime, you can go to the Explore page, find the equivalent home workout plan for your gym one, and select the workout that corresponds to your current workout. Even though it won’t be ticked off as part of your current plan, when you complete that workout it will be recorded in the system so you won’t be adversely affected for a challenge prize (if you are on a challenge plan).
+
+10. *I’m on a gym plan, but I want to switch to a home plan for good. How can I do it?*
+Unfortunately, it’s not possible to switch out a home workout for a gym one just yet - but we’re working on it! In the meantime, you can go to the Explore page, find the equivalent home workout plan for your gym one, and select the workout that corresponds to your current workout. Even though it won’t be ticked off as part of your current plan, when you complete that workout it will be recorded in the system so you won’t be adversely affected for a challenge prize (if you are on a challenge plan).
+
+11. *How can I change my plan and continue on another one from where I’ve left this one?*
+If you’d like to change your plan, just go to the Explore page and pick the new plan that you want to. You can then go through the regular flow and schedule it in. When you confirm scheduling your new plan however, your current plan will be wiped and your new plan will appear in the calendar.
+Each plan is built independently - therefore, you cannot start a new plan halfway through. Therefore, if you want to switch from one plan to another, you cannot pick up on the second plan where you stopped on the first one.
+
+12. *How can I restart my plan?*
+Go to Dashboard > Workout Plan Panel > Plan Overview > scroll down to the bottom, and select ‘Restart Plan’. NOTE - if you restart a plan, it will automatically restart today. You will also lose any progress you have on your current plan. Your completed workouts will still be tracked in historic data, but you will have a new current plan with no progress.
+
+13. *I don’t have the equipment for this workout. What do I do?*
+Unfortunately we don’t have an equipment substitution feature at the minute, though we are working on one behind the scenes at the moment. If you would love this feature, then go to the ‘feedback’ section of the app and email us about it! To get to this part, go to ‘Today’ > tap your profile pic > scroll down to About (Feedback) > leave your feedback there!
+We read all feedback emails and will aim to get back to you as soon as possible :)
+
+14. *This plan is too difficult/easy. What do I do?*
+The easiest way to change the plan difficulty is via the weights involved - if you’re finding it too difficult, drop the weight and focus on proper form. If you’re finding the plans too easy - great news, it’s time to increase the weight! You are in a position to safely push yourself further.
+If you really want a new change, you can go to the Explore page and find a more challenging plan. However note that if you schedule in a new plan, you will lose progress on the current one. Your completed workouts will still be tracked in historic data, but you will have a new current plan with no progress.
+
+15. *My workout isn’t saving. What do I do?*
+If you reach the summary page of a workout and it hasn’t saved, it’s almost always just due to a flaky internet connection. Just wait a little while and try again - usually, it resolves itself. Sometimes, even when your device says that you’ve got a good connection, you may have just done a very extensive long workout - which usually takes a bit more time to save. No sweat, congratulate yourself for getting in a great session, wait/retry a couple more times and you’ll be good!
+
+16. *How can I get a personalised plan for me, I don’t want a generic one?*
+Whilst we don’t offer completely personalised plans at the moment, if you would like to request one, then go to the ‘feedback’ section of the app and email us about it! To get to this part, go to ‘Today’ > tap your profile pic > scroll down to About (Feedback) > leave your feedback there!
+We read all feedback emails and will aim to get back to you as soon as possible :)
